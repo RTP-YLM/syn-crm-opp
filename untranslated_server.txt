@@ -1,0 +1,446 @@
+Event company
+Event dashboard
+Event details
+Event external ID
+Event name
+Event note
+Event opportunity
+Event Participants
+Event person
+Event task
+Event workflow
+Event workflow run
+Event workflow version
+Event workspace member
+Events linked to the person
+Events linked to the workspace member
+Exclude non professional emails
+Executed by
+Expected the same constraint fields to be used consistently across all operations for {connectFieldName}.
+Favorite company
+Favorite dashboard
+Favorite folder position
+Favorite note
+Favorite opportunity
+Favorite person
+Favorite position
+Favorite task
+Favorite workflow
+Favorite workflow run
+Favorite workflow version
+Favorite workspace member
+Favorites in this folder
+Favorites linked to the company
+Favorites linked to the contact
+Favorites linked to the dashboard
+Favorites linked to the note
+Favorites linked to the opportunity
+Favorites linked to the task
+Favorites linked to the workflow
+Favorites linked to the workflow run
+Favorites linked to the workflow version
+Favorites linked to the workspace member
+Favorites tied to the {label}
+Field already exists
+Field cannot be indexed as it belongs to a different object
+Field cannot be used as label identifier
+Field declared as image identifier not found
+Field declared as label identifier not found
+Field does not belong to the indexed object
+Field ID is already used in another index
+Field Metadata Id
+Field metadata not found
+Field metadata to update not found
+Field metadata to update object metadata not found
+Field metadata used for aggregate operation
+Field name is not synced with field label
+Field referenced in index does not exist
+Field to create related object not found
+Field to update not found
+Field used for full-text search
+Field Value
+FieldMetadataId is required
+FieldMetadataId is required to create a view field.
+FieldMetadataId is required to create a view filter group.
+FieldMetadataId is required to create a view filter.
+FieldMetadataId is required to create a view group.
+FieldMetadataId is required to create a view sort.
+Folder for Message Channel
+Folder name
+Forbidden updated properties for relation field metadata
+Form action fields must have a defined label and type
+Form action fields must have unique names
+Form action must have at least one field
+Full path
+Group by this field value
+handle
+Handle Aliases
+Header message Id
+iCal UID
+ICP
+Id
+Ideal Customer Profile:  Indicates whether the company is the most suitable and valuable customer for you
+If defined default value must contain at least one value
+Index already exists
+Index field has an invalid reference
+Index field ID already exists in another index
+Index field references incorrect index metadata
+Index must have at least one field
+Index related object not found
+Index to delete not found
+Index with same id already exists
+Index with same name already exists
+Input is too short: \{name}\
+Invalid calling code {callingCode}
+Invalid Captcha, please try another device
+Invalid country code {countryCode}
+Invalid day value. Should be integer greater than 1
+Invalid hour value. Should be integer between 0 and 23
+Invalid hour value. Should be integer greater than 1
+Invalid label: \{label}\
+Invalid minute value. Should be integer between 0 and 59
+Invalid minute value. Should be integer greater than 1
+Invalid morph relation input
+Invalid relation creation payload
+Invalid setting type provided in cron trigger
+Invalid trigger type for enabling workflow trigger
+Invalid uuid {id}
+Invalid verification code. Please try again.
+Invalid view sort data
+Invalid view sort data for view sort id: {id}
+Is canceled
+Is Contact Auto Creation Enabled
+Is Full Day
+Is Organizer
+Is Sent Folder
+Is Sync Enabled
+Is Synced
+Job Title
+Join your team on Twenty
+JSON object containing custom connection parameters
+Json object to provide steps
+Json object to provide trigger
+Json value for event details
+kanbanfieldMetadataId
+Label is required
+Label must not be empty
+Label must not contain a comma
+Last published Version Id
+Last sync cursor
+Last sync date
+Last sync history ID
+Last time the record was changed
+Last update
+Linked Object Metadata Id
+Linked Record cached name
+Linked Record id
+Linkedin
+List of opportunities for which that person is the point of contact
+Logical Operator
+Logical operator for the filter group
+Maximum number of records to upsert is {QUERY_MAX_RECORDS}.
+Meet Link
+Message Channel Association
+Message Channel Id
+Message Channel Message Association
+Message Channel Message Associations
+Message Direction
+Message External Id
+Message Folder
+Message Folders
+Message Id
+Message id from the message header
+Message id from the messaging provider
+Message Synced with a Message Channel
+Message Thread Id
+Messages from the channel.
+Messages from the thread.
+Messaging provider access token
+Messaging provider refresh token
+Missing required fields: at least one unique constraint have to be fully populated for '{connectFieldName}'.
+Morph relation creation payloads must have the same relation type
+Morph relation creation payloads must only contain relation to other object metadata
+Morph relation creation payloads must only contain relation to the same object metadata
+Morph relation fields are disabled for your workspace
+Multi-select field default value must be an array
+Multiple records found with the same unique field values for {conflictingFieldsValues}. Cannot determine which record to update.
+Name \{computedMetadataNameFromLabel}\ cannot be the same on both side of the relation
+Name \{flatFieldMetadataName}\ is not available
+Name \{flatFieldMetadataName}\ is not available as it is already used by another field
+Name is not available, it may be duplicating another field's name.
+Name is not valid: it must start with lowercase letter and contain only alphanumeric letters
+Name is too long
+Name is too long: it exceeds the 63 characters limit.
+Name is too short
+Name of the favorite folder
+Name of the workflow run
+Name should be in camelCase
+Names are not synced with labels
+No event name provided in database event trigger
+No input provided in form step
+No pattern provided in CUSTOM cron trigger
+No schedule provided in cron trigger
+No setting type provided in cron trigger
+No steps provided in workflow version
+No trigger type provided
+Note attachments
+Note body
+Note record position
+Note targets
+Note title
+Notes tied to the {label}
+Notes tied to the company
+Notes tied to the contact
+Notes tied to the opportunity
+NoteTarget company
+NoteTarget note
+NoteTarget opportunity
+NoteTarget person
+Number of employees in the company
+Object already exists
+Object label is too long
+Object label is too short
+Object Metadata Id
+Object metadata not found
+Object related to field to delete not found
+Object related to field to update not found
+Object related to updated field does not have a label identifier
+Object targeted by field to create not found
+Object targeted by the relation not found
+Object to delete not found
+Object to update not found
+Object with same id already exists
+ObjectMetadataId is required to create a view.
+Open Record In
+Operand
+Opportunities linked to the company.
+Opportunity amount
+Opportunity close date
+Opportunity company
+Opportunity point of contact
+Opportunity probability
+Opportunity record position
+Opportunity stage
+Option id is invalid
+Option id is required
+Option label \{sanitizedLabel}\ is beneath 1 character
+Option label exceeds 63 characters
+Option label format not supported
+Option label is required
+Option label must be a string of at least one character
+Option value \{sanitizedValue}\ is beneath 1 character
+Option value exceeds 63 characters
+Option value format not supported
+Option value is required
+Option value must be a string of at least one character
+Optional aggregate operation
+Options are required for enum fields
+Page Layout ID
+Parent View Filter Group
+Parent View Filter Group Id
+Password too weak
+People linked to the company.
+Person record Position
+Phones
+Position in the parent view filter group
+Position in the view filter group
+Position in view filter group
+Preferred color scheme
+Preferred language
+Probability
+Provided and inferred calling code are conflicting
+Provided and inferred country code are conflicting
+Provided country code and calling code are conflicting
+Provided phone number is invalid {number}
+provider
+Public domain already registered
+Recurring Event ID
+Related user email address
+Relation creation payload is required
+Relation field target metadata not found
+Remote objects are not production ready yet
+Remote objects are not supported yet
+Request has expired, please try again.
+Search vector
+Standard fields cannot be deleted
+Standard objects cannot be deleted
+Start of the week
+State of the workflow run
+Statuses
+Statuses cannot be set manually.
+Step is not a form
+String \{name}\ is not valid: must start with lowercase letter and contain only alphanumeric letters
+Sub field name
+Sync Cursor
+Sync Cursor. Used for syncing events from the calendar provider
+Sync stage
+Sync stage started at
+Sync status
+Target object metadata not found for {connectFieldName}
+Task assignee
+Task attachments
+Task body
+Task due date
+Task record position
+Task status
+Task targets
+Task title
+Tasks assigned to the workspace member
+Tasks tied to the {label}
+Tasks tied to the company
+Tasks tied to the contact
+Tasks tied to the opportunity
+TaskTarget company
+TaskTarget opportunity
+TaskTarget person
+TaskTarget task
+The account handle (email, username, phone number, etc.)
+The account provider
+The company Linkedin account
+The company name
+The company Twitter/X account
+The company website URL. We use this url to fetch the company icon
+The creator of the record
+The current statuses of the workflow versions
+The date the message was received
+The executor of the workflow
+The folder this favorite belongs to
+The initial version of a workflow can not be deleted
+The name is not available
+The opportunity name
+The singular and plural labels cannot be the same for an object
+The singular and plural names cannot be the same for an object
+The workflow automated trigger settings
+The workflow automated trigger type
+The workflow last published version id
+The workflow name
+The workflow version name
+The workflow version status
+This name is not available as it is already used by another field.
+This name is not available.
+Thread External Id
+Thread id from the messaging provider
+Throttle Failure Count
+Time format
+Time zone
+Timeline Activities
+Timeline Activities linked to the company
+Timeline activities linked to the dashboard
+Timeline Activities linked to the note.
+Timeline Activities linked to the opportunity.
+Timeline activities linked to the run
+Timeline Activities linked to the task.
+Timeline activities linked to the version
+Timeline activities linked to the workflow
+Timeline Activities tied to the {label}
+Timeline Activity
+Unique field cannot have a default value
+Unsupported cron schedule type
+Unsupported field metadata type {fieldType}
+Update DateTime
+Updated field name is not synced with label
+User does not have access to this workspace
+User Id
+User is not part of the workspace
+User time zone
+User was not created with email/password
+User's preferred date format
+User's preferred start day of the week
+User's preferred time format
+Validation failed for 0 object(s) and 0 field(s)
+Value must be in UPPER_CASE and follow snake_case \{sanitizedValue}\
+Version status
+Version steps
+Version trigger
+View already exists
+View field already exists
+View field already exists.
+View field metadata already exists
+View field metadata with id {flatViewFieldId} already exists
+View Field position
+View Field related view
+View Field size
+View Field target field
+View field to delete has not been soft deleted
+View field to delete not found
+View field to destroy not found
+View field to update not found
+View Field visibility
+View field with same fieldmetadataId and viewId already exists
+View Filter Display Value
+View Filter Group Id
+View Filter operand
+View Filter related view
+View Filter target field
+View Filter value
+View Group related view
+View Group target field
+View Group visibility
+View icon
+View Kanban column field
+View key
+View name
+View not found
+View position
+View sort (id: {id}) not found
+View Sort direction
+View sort not found
+View Sort related view
+View Sort target field
+View target object
+View to delete has not been soft deleted
+View to delete not found
+View to destroy not found
+View to update not found
+View type
+View with same id is already exists
+ViewId
+ViewId is required
+ViewId is required to create a view field.
+ViewId is required to create a view filter group.
+ViewId is required to create a view filter.
+ViewId is required to create a view group.
+ViewId is required to create a view sort.
+We are experiencing a temporary issue with our database. Please try again later.
+Welcome to Twenty: Please Confirm Your Email
+Workflow automated triggers linked to the workflow.
+Workflow linked to the run.
+Workflow record position
+Workflow run ended at
+Workflow run enqueued at
+Workflow run position
+Workflow run started at
+Workflow run status
+Workflow runs linked to the version.
+Workflow runs linked to the workflow.
+Workflow version
+Workflow version does not contain at least one step
+Workflow version does not contain trigger
+Workflow version is not in draft status
+Workflow version linked to the run.
+Workflow version position
+Workflow versions linked to the workflow.
+WorkflowAutomatedTrigger
+WorkflowAutomatedTrigger workflow
+WorkflowAutomatedTriggers
+WorkflowVersion
+WorkflowVersion workflow
+Workspace is not ready to welcome new members
+Workspace member
+Workspace member avatar
+Workspace member name
+Workspace member position
+WorkspaceId is required
+WorkspaceId is required to create a view field.
+WorkspaceId is required to create a view filter group.
+WorkspaceId is required to create a view filter.
+WorkspaceId is required to create a view group.
+WorkspaceId is required to create a view sort.
+WorkspaceId is required to create a view.
+WorkspaceMember
+Wrong password
+You must be authenticated to perform this action.
+Your app version is out of date. Please refresh the page to continue.
+Your Password Has Been Successfully Changed
+Your team member responsible for managing the company account
+Your workspace has been updated with a new data model. Please refresh the page.

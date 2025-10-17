@@ -35,10 +35,7 @@
       "inputs": ["^production", "production"],
       "dependsOn": ["^build"]
     },
-    "start": {
-      "cache": true,
-      "dependsOn": ["^build"]
-    },
+    "start": {"cache": true},
     "lint": {
       "executor": "@nx/eslint:lint",
       "cache": true,
@@ -318,3 +315,4 @@
     "enabled": false
   }
 }
+

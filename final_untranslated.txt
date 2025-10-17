@@ -1,0 +1,129 @@
+Name \"{computedMetadataNameFromLabel}\" cannot be the same on both side of the relation
+Name \"{flatFieldMetadataName}\" is not available
+Name \"{flatFieldMetadataName}\" is not available as it is already used by another field
+String \"{name}\" is not valid: must start with lowercase letter and contain only alphanumeric letters
+The workflow version name
+This name is not available as it is already used by another field.
+This name is not available.
+Thread External Id
+Thread id from the messaging provider
+Throttle Failure Count
+Time format
+Time zone
+Timeline Activities
+Timeline Activities linked to the company
+Timeline activities linked to the dashboard
+Timeline Activities linked to the note.
+Timeline Activities linked to the opportunity.
+Timeline activities linked to the run
+Timeline Activities linked to the task.
+Timeline activities linked to the version
+Timeline activities linked to the workflow
+Timeline Activities tied to the {label}
+Timeline Activity
+Unique field cannot have a default value
+Unsupported cron schedule type
+Unsupported field metadata type {fieldType}
+Update DateTime
+Updated field name is not synced with label
+User does not have access to this workspace
+User Id
+User is not part of the workspace
+User time zone
+User was not created with email/password
+User's preferred date format
+User's preferred start day of the week
+User's preferred time format
+Validation failed for 0 object(s) and 0 field(s)
+Value must be in UPPER_CASE and follow snake_case \"{sanitizedValue}\"
+Version steps
+Version trigger
+View field already exists
+View field already exists.
+View field metadata already exists
+View field metadata with id {flatViewFieldId} already exists
+View Field position
+View Field related view
+View Field size
+View Field target field
+View field to delete has not been soft deleted
+View field to delete not found
+View field to destroy not found
+View field to update not found
+View Field visibility
+View field with same fieldmetadataId and viewId already exists
+View Filter Display Value
+View Filter Group Id
+View Filter operand
+View Filter related view
+View Filter target field
+View Filter value
+View Group related view
+View Group target field
+View Group visibility
+View icon
+View Kanban column field
+View key
+View name
+View position
+View sort (id: {id}) not found
+View Sort direction
+View sort not found
+View Sort related view
+View Sort target field
+View target object
+View to delete has not been soft deleted
+View to delete not found
+View to destroy not found
+View to update not found
+View type
+View with same id is already exists
+ViewId
+ViewId is required
+ViewId is required to create a view field.
+ViewId is required to create a view filter group.
+ViewId is required to create a view filter.
+ViewId is required to create a view group.
+ViewId is required to create a view sort.
+We are experiencing a temporary issue with our database. Please try again later.
+Welcome to Twenty: Please Confirm Your Email
+Workflow automated triggers linked to the workflow.
+Workflow linked to the run.
+Workflow record position
+Workflow run ended at
+Workflow run enqueued at
+Workflow run position
+Workflow run started at
+Workflow runs linked to the version.
+Workflow runs linked to the workflow.
+Workflow version
+Workflow version does not contain at least one step
+Workflow version does not contain trigger
+Workflow version is not in draft status
+Workflow version linked to the run.
+Workflow version position
+Workflow versions linked to the workflow.
+WorkflowAutomatedTrigger
+WorkflowAutomatedTrigger workflow
+WorkflowAutomatedTriggers
+WorkflowVersion
+WorkflowVersion workflow
+Workspace is not ready to welcome new members
+Workspace member
+Workspace member avatar
+Workspace member name
+Workspace member position
+WorkspaceId is required
+WorkspaceId is required to create a view field.
+WorkspaceId is required to create a view filter group.
+WorkspaceId is required to create a view filter.
+WorkspaceId is required to create a view group.
+WorkspaceId is required to create a view sort.
+WorkspaceId is required to create a view.
+WorkspaceMember
+Wrong password
+You must be authenticated to perform this action.
+Your app version is out of date. Please refresh the page to continue.
+Your Password Has Been Successfully Changed
+Your team member responsible for managing the company account
+Your workspace has been updated with a new data model. Please refresh the page.

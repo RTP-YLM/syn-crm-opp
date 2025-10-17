@@ -7,10 +7,10 @@
  *                              |___/
  */
 
-export type { AvatarProps } from './avatar/components/Avatar';
-export { Avatar } from './avatar/components/Avatar';
 export type { AvatarGroupProps } from './avatar/components/AvatarGroup';
 export { AvatarGroup } from './avatar/components/AvatarGroup';
+export type { AvatarProps } from './avatar/components/Avatar';
+export { Avatar } from './avatar/components/Avatar';
 export { invalidAvatarUrlsState } from './avatar/components/states/isInvalidAvatarUrlState';
 export { AVATAR_PROPERTIES_BY_SIZE } from './avatar/constants/AvatarPropertiesBySize';
 export type { AvatarSize } from './avatar/types/AvatarSize';
@@ -28,16 +28,16 @@ export type {
 export { ColorSample } from './color/components/ColorSample';
 export { IconAddressBook } from './icon/components/IconAddressBook';
 export { IconGmail } from './icon/components/IconGmail';
-export { IconGoogle } from './icon/components/IconGoogle';
 export { IconGoogleCalendar } from './icon/components/IconGoogleCalendar';
+export { IconGoogle } from './icon/components/IconGoogle';
 export { IconLockCustom } from './icon/components/IconLock';
-export { IconMicrosoft } from './icon/components/IconMicrosoft';
 export { IconMicrosoftCalendar } from './icon/components/IconMicrosoftCalendar';
 export { IconMicrosoftOutlook } from './icon/components/IconMicrosoftOutlook';
+export { IconMicrosoft } from './icon/components/IconMicrosoft';
 export { IconRelationManyToOne } from './icon/components/IconRelationManyToOne';
 export { IconTrashXOff } from './icon/components/IconTrashXOff';
-export { IconTwentyStar } from './icon/components/IconTwentyStar';
 export { IconTwentyStarFilled } from './icon/components/IconTwentyStarFilled';
+export { IconTwentyStar } from './icon/components/IconTwentyStar';
 export { IllustrationIconArray } from './icon/components/IllustrationIconArray';
 export { IllustrationIconCalendarEvent } from './icon/components/IllustrationIconCalendarEvent';
 export { IllustrationIconCalendarTime } from './icon/components/IllustrationIconCalendarTime';
@@ -53,8 +53,8 @@ export { IllustrationIconOneToOne } from './icon/components/IllustrationIconOneT
 export { IllustrationIconPhone } from './icon/components/IllustrationIconPhone';
 export { IllustrationIconSetting } from './icon/components/IllustrationIconSetting';
 export { IllustrationIconStar } from './icon/components/IllustrationIconStar';
-export { IllustrationIconTag } from './icon/components/IllustrationIconTag';
 export { IllustrationIconTags } from './icon/components/IllustrationIconTags';
+export { IllustrationIconTag } from './icon/components/IllustrationIconTag';
 export { IllustrationIconText } from './icon/components/IllustrationIconText';
 export { IllustrationIconToggle } from './icon/components/IllustrationIconToggle';
 export { IllustrationIconUid } from './icon/components/IllustrationIconUid';

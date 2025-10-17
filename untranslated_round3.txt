@@ -1,0 +1,100 @@
+Invalid minute value. Should be integer between 0 and 59
+Invalid minute value. Should be integer greater than 1
+Invalid morph relation input
+Invalid relation creation payload
+Invalid setting type provided in cron trigger
+Invalid trigger type for enabling workflow trigger
+Invalid uuid {id}
+Invalid verification code. Please try again.
+Invalid view sort data
+Invalid view sort data for view sort id: {id}
+Is canceled
+Is Contact Auto Creation Enabled
+Is Full Day
+Is Organizer
+Is Sent Folder
+Is Sync Enabled
+Is Synced
+Job Title
+Join your team on Twenty
+JSON object containing custom connection parameters
+Json object to provide steps
+Json object to provide trigger
+Json value for event details
+kanbanfieldMetadataId
+Label is required
+Label must not be empty
+Label must not contain a comma
+Last published Version Id
+Last sync cursor
+Last sync date
+Last time the record was changed
+Last update
+Linked Object Metadata Id
+Linked Record cached name
+Linked Record id
+Linkedin
+List of opportunities for which that person is the point of contact
+Logical Operator
+Logical operator for the filter group
+Maximum number of records to upsert is {QUERY_MAX_RECORDS}.
+Meet Link
+Message Channel Association
+Message Channel Id
+Message Channel Message Association
+Message Channel Message Associations
+Message External Id
+Message Folder
+Message Folders
+Message Id
+Message id from the message header
+Message id from the messaging provider
+Message Synced with a Message Channel
+Message Thread Id
+Messages from the channel.
+Messages from the thread.
+Messaging provider access token
+Messaging provider refresh token
+Missing required fields: at least one unique constraint have to be fully populated for '{connectFieldName}'.
+Morph relation creation payloads must have the same relation type
+Morph relation creation payloads must only contain relation to other object metadata
+Morph relation creation payloads must only contain relation to the same object metadata
+Morph relation fields are disabled for your workspace
+Multi-select field default value must be an array
+Multiple records found with the same unique field values for {conflictingFieldsValues}. Cannot determine which record to update.
+Name \{computedMetadataNameFromLabel}\ cannot be the same on both side of the relation
+Name \{flatFieldMetadataName}\ is not available
+Name \{flatFieldMetadataName}\ is not available as it is already used by another field
+Name is not available, it may be duplicating another field's name.
+Name is not valid: it must start with lowercase letter and contain only alphanumeric letters
+Name is too long
+Name is too long: it exceeds the 63 characters limit.
+Name is too short
+Name of the favorite folder
+Name of the workflow run
+Name should be in camelCase
+Names are not synced with labels
+No event name provided in database event trigger
+No input provided in form step
+No pattern provided in CUSTOM cron trigger
+No schedule provided in cron trigger
+No setting type provided in cron trigger
+No steps provided in workflow version
+No trigger type provided
+Note attachments
+Note record position
+Note targets
+Note title
+Notes tied to the {label}
+Notes tied to the company
+Notes tied to the contact
+Notes tied to the opportunity
+NoteTarget company
+NoteTarget note
+NoteTarget opportunity
+NoteTarget person
+Number of employees in the company
+Object label is too long
+Object label is too short
+Object related to field to delete not found
+Object related to field to update not found

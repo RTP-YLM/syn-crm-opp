@@ -55,6 +55,39 @@ export default defineConfig(({ command }) => {
     tsconfigPath: tsConfigPath,
   };
 
+  const plugins = [
+    react({
+      jsxImportSource: '@emotion/react',
+      plugins: [['@swc/plugin-emotion', {}]],
+    }),
+    tsconfigPaths({
+      projects: ['tsconfig.json'],
+    }),
+    svgr(),
+    dts(dtsConfig),
+    wyw({
+      include: [
+        '**/OverflowingTextWithTooltip.tsx',
+        '**/Tag.tsx',
+        '**/Avatar.tsx',
+        '**/Chip.tsx',
+        '**/LinkChip.tsx',
+        '**/Avatar.tsx',
+        '**/AvatarChipLeftComponent.tsx',
+        '**/ContactLink.tsx',
+        '**/RoundedLink.tsx',
+      ],
+      babelOptions: {
+        presets: ['@babel/preset-typescript', '@babel/preset-react'],
+      },
+    }),
+  ];
+
+  if (!isBuildCommand) {
+    plugins.push(checker(checkersConfig));
+  }
+
+
   return {
     css: {
       modules: {
@@ -67,36 +100,7 @@ export default defineConfig(({ command }) => {
     root: __dirname,
     cacheDir: '../../node_modules/.vite/packages/twenty-ui',
     assetsInclude: ['src/**/*.svg'],
-    plugins: [
-      react({
-        jsxImportSource: '@emotion/react',
-        plugins: [['@swc/plugin-emotion', {}]],
-      }),
-      tsconfigPaths({
-        projects: ['tsconfig.json'],
-      }),
-      svgr(),
-      dts(dtsConfig),
-      checker(checkersConfig),
-      wyw({
-        include: [
-          '**/OverflowingTextWithTooltip.tsx',
-          '**/Tag.tsx',
-          '**/Avatar.tsx',
-          '**/Chip.tsx',
-          '**/LinkChip.tsx',
-          '**/Avatar.tsx',
-          '**/AvatarChipLeftComponent.tsx',
-          '**/ContactLink.tsx',
-          '**/RoundedLink.tsx',
-        ],
-        babelOptions: {
-          presets: ['@babel/preset-typescript', '@babel/preset-react'],
-        },
-      }),
-    ],
-    // Configuration for building your library.
-    // See: https://vitejs.dev/guide/build.html#library-mode
+    plugins,
     build: {
       cssCodeSplit: false,
       minify: 'esbuild',
@@ -144,3 +148,9 @@ export default defineConfig(({ command }) => {
     logLevel: 'error',
   };
 });
+
+
+
+
+
+

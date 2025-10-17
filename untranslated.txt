@@ -1,0 +1,1069 @@
+
+Brief explanation of this output field
+By using Twenty, you agree to the
+Calculate
+CalDAV Configuration
+CalDAV Password
+CalDAV Server
+CalDAV Username
+caldav.example.com
+Calendar Event
+Calendar settings
+Calendar start day
+Calendar Sync
+Calendar view
+Calendar View
+Cancel Plan
+Cancel your subscription
+Can't change API names for standard objects
+Can't scan? Copy the
+Catalan
+Change Color
+Change email
+Change Password
+Change Plan
+Change subdomain?
+Change to Organization Plan?
+Change to Yearly?
+Changelog
+Chat
+Check your Emails
+Checkout session error. Please retry or contact Twenty team
+Chinese — Simplified
+Chinese — Traditional
+Choose a Workspace
+Choose between OIDC and SAML protocols
+Choose between Short and Full
+Choose the default currency that will apply
+Choose the fields that will identify your records
+Choose the format used to display date value
+Choose your Trial
+City
+Clear
+Clear the field or \"X\" to revert to environment/default value.
+Click on \"Add Field\" below to add the first input to your form. The form will pop up on the user's screen when the workflow is launched from a manual trigger. For other types of triggers, it will be displayed in the Workflow run record page.
+Click on \"Add Output Field\" below to define the structure of your AI agent's response. These fields will be used to format and validate the AI's output when the workflow is executed, and can be referenced by subsequent workflow steps.
+Click on the checkmark to apply your changes.
+Click to see data
+Client ID
+Client Secret
+Client Settings
+Close
+Close command menu
+Code
+Code Editor
+Collapse
+Color code
+column data is not compatible with Multi-Select. Format required is '[\"option1\", \"option2\"]' or option1,option2.
+Columns not matched:
+Command Icon
+Compact view
+completed
+Conditions
+Config Variables
+Configure an SSO connection
+Configure and customize your calendar preferences.
+Configure CalDAV settings to sync your calendar events.
+Configure how dates are displayed across the app
+Configure how we should display your events in your calendar
+Configure iFrame
+Configure IMAP settings to receive and sync your emails.
+Configure SMTP settings to send emails from your account.
+Configure which agents this agent can hand off conversations to
+Configure your emails and calendar settings.
+Confirm
+Connect a new account to your workspace
+Connect Account
+Connect with Google
+Connect with Microsoft
+Connected accounts
+Connection settings
+Connection successfully created
+Connection successfully updated
+Contact auto-creation
+Contains
+Context
+Continue with Email
+Continue with Google
+Continue with Microsoft
+Control which folders are synced
+Control which types of entities this role can be assigned to
+Copied to clipboard
+Copy
+Copy invitation link
+Copy link
+Copy link to view
+Copy paste the code below
+Copy Setup Key
+Copy this key as it will not be visible again
+Core
+Cost
+Cost per 1k Extra Credits
+Could not delete approved access domain
+Couldn't copy to clipboard
+Couldn't upload the file.
+Count all
+Count empty
+Count false
+Count not empty
+Count true
+Count unique values
+Country
+Create {targetObjectLabelSingular}
+Create a new AI agent
+Create a workflow and return here to view its versions
+Create a workspace
+Create API key
+Create custom view
+Create date field
+Create new record
+Create new workflow
+Create profile
+Create Profile
+Create Related Record
+Create Role
+Create select field
+Create Select...
+Create view
+Create View
+Create webhook
+Create Webhook
+Create Workspace
+Create your workspace
+Creating your data model...
+Creating your workspace
+Credit Plan
+Credit Usage
+Credits Used
+currencies
+Current value from server environment. Set a custom value to override.
+Current version
+Custom Domain
+Custom domain updated
+Custom objects
+Customise the fields available in the {objectLabelSingular} views.
+Customization
+Customize Domain
+Customize field settings
+Customize fields
+Customize your workspace security
+Czech
+Danger zone
+Danish
+Dark
+Data deletion
+Data model
+Data Model
+Data model - Settings
+Data type
+Database configuration is currently disabled.
+Date
+Date and time
+Date field
+Date format
+day
+Day
+days
+Days between triggers
+Deactivate \"Synchronize Objects Labels and API Names\" to set a custom API name
+Deactivate object
+Deactivate this field
+Deactivate Workflow
+Deactivated
+Decide which Sub-address fields you want to display
+Default
+Default Country
+Default Country Code
+Default Role
+Default value
+Default Value
+Default View
+Define the name and description of your object
+Define user roles and access levels
+Define what will be visible to other users in your workspace
+delete
+Delete {objectLabelPlural}
+Delete account
+Delete account and all the associated data
+Delete Agent
+Delete API key
+Delete branch
+Delete field
+Delete records
+Delete Records on All Objects
+Delete role
+Delete Role Permanently
+Delete this agent
+Delete this integration
+Delete this role and assign a new role to its members
+Delete this webhook
+Delete Two-Factor Authentication Method
+Delete view
+Delete webhook
+Delete workflow
+Delete workflows
+Delete workspace
+Delete your whole workspace
+Deleted records
+Deleting this method will remove it permanently from your account.
+Describe what you want the AI to do...
+Describe when this handoff should be used
+Description
+Description (Optional)
+destroy
+Destroy
+Destroy {objectLabelPlural}
+Destroy Records on All Objects
+Discard Draft
+Display
+Display a button in the top navbar to trigger this workflow
+Display as a plain number or a percentage
+Display Format
+Display text on multiple lines
+Do not import
+Documentation
+Doesn't contain
+Domains have to be smaller than 256 characters, cannot contain spaces and cannot contain any special characters.
+Don’t auto-create contacts.
+Don’t create contacts from/to Gmail, Outlook emails
+Don’t sync emails from team@ support@ noreply@...
+Download file
+Download sample file.
+Drop file here...
+Duplicate node
+Dutch
+E.g. backoffice integration
+e.g., summary, status, count
+Earliest
+Earliest date
+Edit {objectLabelPlural}
+Edit Account
+Edit Agent
+Edit Connection
+Edit CRM data structure and fields
+Edit field values
+Edit Fields
+Edit iFrame
+Edit payment method, see your invoices and more
+Edit Records on All Objects
+Edit the information to connect your database
+Edit your subdomain name or set a custom domain.
+Eighth
+Email Address
+Email cannot be empty
+Email copied to clipboard
+Email integration
+Email or domain is already in blocklist
+Email verification
+Email verification failed
+Email Verification Failed
+Email verification link resent!
+Email verified.
+Email/Domain
+Emails settings
+employees
+Employees
+Empty Array
+Empty Inbox
+Empty Node
+Empty Object
+Endpoint URL
+Enforce two-step verification for every user login.
+Enhances security by requiring a code along with your password
+Enjoy a {withCreditCardTrialPeriodDuration}-days free trial
+Enter a question...
+Enter a value to store in database
+Enter agent name*
+Enter array of items or variable expression
+Enter in <0>Unicode</0> format
+Enter the credentials to set the connection
+Enter the infos to set the connection
+Enter the system prompt that defines this agent's behavior and capabilities
+Enter user ID or email address
+Enter value
+Enterprise
+Entity ID copied to clipboard
+Environment variable
+Error copying to clipboard
+Error deleting api key.
+Error deleting invitation
+Error deleting SSO Identity Provider
+Error editing SSO Identity Provider
+Error loading message
+Error regenerating api key.
+Error resending invitation
+Error updating role
+Error validating approved access domain
+Error while ending trial period. Please contact Twenty team.
+Error while switching subscription to Organization Plan.
+Error while switching subscription to Yearly.
+Establish Webhook endpoints for notifications on asynchronous events.
+Event visibility
+Events you participated in are displayed in red.
+Everything
+Exclude group emails
+Exclude non-professional emails
+Exclude the following people and domains from my email sync. Internal conversations will not be imported
+Existing objects
+Exit
+Exit import flow
+Exit Settings
+Expand
+Expand to Full Screen
+Experience
+Experience - Settings
+Expiration
+Expiration Date
+Expired
+Expires
+Expires in
+Expires in {dateDiff}
+Export CSV
+Export records
+Export run
+Export runs
+Export to PDF
+Export version
+Export versions
+Export view
+Export workflow
+Export workflows
+Expression
+Extra Credits Used
+Failed to create handoff
+Failed to load webhook
+Failed to remove file
+Failed to remove handoff
+Failed to remove override
+Failed to update price.
+Failed to update variable
+Failed to upload file: {fileName}
+False
+Feature Flag
+Feature Flags & Impersonation
+Field name
+Field Name
+Field on destination
+Field type
+Fields Count
+Fields Permissions
+Fifth
+Finish
+Finish flow with errors
+Finished thinking
+Finnish
+First
+First 10 lines
+First 2 lines
+First 5 lines
+First Name
+Folder
+Folder Management
+Forgot your password?
+Format e.g. d-MMM-y (qqq''yy)
+Fourth
+French
+Full access
+Functions
+Functions - Settings
+General - Settings
+German
+Get the most out of your workspace by inviting your team.
+Get your subscription
+Global
+Go to Companies
+Go to Draft
+Go to Notes
+Go to Opportunities
+Go to People
+Go to runs
+Go to Settings
+Go to Tasks
+Go to workflows
+Grant access to your workspace so we can troubleshoot problems.
+Granted for this object
+Grants permission to perform all available actions without restriction
+GraphQL API Playground
+Greater than or equal
+Greek
+Group by
+Handoff created successfully
+Handoff removed successfully
+Health Status
+Hebrew
+Hidden fields
+Hidden Fields
+Hide
+Hide deleted
+Hide deleted records
+Hide deleted runs
+Hide deleted workflows
+Hide empty groups
+Hide hidden groups
+Hours between triggers
+How you'll be identified on the app.
+How your system is doing
+HTTP Request
+https://example.com/webhook
+Human Input
+Hungarian
+Icon
+Icon and Name
+ID
+Identifier
+Identity Provider
+Identity Provider Metadata XML
+If this is unexpected, please verify your settings.
+If you’ve lost this key, you can regenerate it, but be aware that any script using this key will need to be updated. Please type\"{confirmationValue}\" to confirm.
+IMAP Configuration
+IMAP Encryption
+IMAP Password
+IMAP Port
+IMAP Server
+imap.example.com
+Impersonate
+Import CSV
+Import records
+Import workflows
+Importing Data ...
+In {dateDiff}
+Inbox
+Indexes
+Input must be in camel case and cannot start with a number
+Input settings
+Insert a JSON input, then press \"Run\" to test your function.
+Instances
+Instructions for AI
+Integrations - Settings
+Interact with your workspace data
+Invalid 2FA information.
+Invalid API key
+Invalid auth provider
+Invalid email
+Invalid email or domain
+Invalid email verification link.
+Invalid File
+Invalid form values
+Invalid verification code. Please try again.
+Invalid workspace
+Invitations
+Invite
+Invite by email
+Invite by link
+Invite by Link
+Invite link sent to email addresses
+Invite user
+Invite your team
+Is
+Is after
+Is before
+Is empty
+Is in future
+Is in past
+Is not
+is not a valid array
+is not a valid calling code
+is not a valid country code
+is not a valid date (format: '2021-12-01')
+is not a valid date time (format: '2021-12-01T00:00:00Z')
+is not a valid email
+is not a valid JSON
+is not a valid phone number
+is not a valid URL
+is not a valid UUID
+Is not empty
+Is not null
+Is relative
+Is today
+Issuer URI
+Italian
+Items to iterate over
+Iterator
+john.doe
+john.doe@example.com
+Join {workspaceName} team
+Kanban
+Korean
+Lab
+Last 1 hour
+Last 1 Hour (oldest → newest)
+Last 12 hours
+Last 12 Hours (oldest → newest)
+Last 24 Hours (oldest → newest)
+Last 4 hours
+Last 4 Hours (oldest → newest)
+Last 7 Days (oldest → newest)
+Last message {lastMessageSentAtFormatted}
+Last Name
+Last payment failed. Please contact your admin.
+Last payment failed. Please update your billing details.
+Latest
+Latest date
+Latest version
+Launch
+Layout
+Leave blank if you don't need calendar sync.
+Leave blank if you don't need to import emails.
+Leave blank if you don't need to send emails.
+Less than or equal
+Light
+Link copied to clipboard
+Listing
+Listings
+Loading csv ... 
+Loading metrics data...
+Log out
+Login token missing. Two Factor Authentication setup can not be initiated.
+Logout
+Look up users and manage their workspace feature flags or impersonate them.
+Look up users to impersonate them.
+loop
+Mail Account
+Manage API keys and webhooks
+Manage billing information
+Manage favorite
+Manage Members
+Manage security policies
+Manage support access settings
+Manage the members of your workspace here
+Manage workflows
+Manage your internet accounts.
+Match Columns
+Max import capacity: {formatSpreadsheetMaxRecordImportCapacity} records. Otherwise, consider splitting your file or using the API.
+MCP
+MCP Configuration copied to clipboard
+Me
+Member of
+Members - Settings
+Merge
+Merge preview
+Merge records
+Message not found
+Message Sync
+Metadata
+Metadata file generation failed
+Minutes between triggers
+Monday
+Monitor the execution of your calendar events sync job
+Monitor the execution of your emails sync job
+month
+Month
+monthly
+More
+More options
+Move left
+Move right
+must be a number
+must be an array of valid emails
+Name can not be empty
+Name of your API key
+Name of your workspace
+Navbar
+Navigate to next record
+Navigate to next version
+Navigate to next workflow
+Navigate to previous record
+Navigate to previous version
+Navigate to previous workflow
+Never
+Never expires
+New {objectLabelSingular}
+New account
+New Account
+New Agent
+New Approved Access Domain
+New Field
+New key
+New Key
+New Object
+New Password
+New record
+New SSO Configuration
+New SSO provider
+Next Step
+Ninth
+No
+No {fieldLabel}
+No {objectNameSingular}
+No Agent
+No agents assigned
+No agents available
+No agents available for handoff
+No agents match your search
+No API keys assigned
+No API keys available
+No API keys match your search
+No available fields to select
+No change detected
+No config variables match your current filters. Try adjusting your filters or search criteria.
+No country
+No Data Available for Remote Table
+No data containing errors
+No data found
+No Date field
+No Deleted {objectLabelSingular} found
+No deleted records matching the filter criteria were found.
+No description
+No email exchange has occurred with this record yet.
+No Files
+No folders found for this account
+No free workflow executions left. End trial period and activate your billing to continue.
+No free workflow executions left. Please contact your admin.
+No handoffs configured for this agent
+No handoffs match your search
+No latest version found
+No members
+No members assigned
+No members match your search
+No metrics data available
+No models available. Please configure AI models in your workspace settings.
+No option found
+No output available
+No payment method found. Please update your billing details.
+No permissions have been set for individual objects.
+No records found
+No results
+No Results
+No roles found
+No rows with errors
+No Select field
+No variables found
+No workflow runs yet
+No workflow versions yet
+None
+Norwegian
+Not all columns matched
+Not available for default view
+Not available on Default View
+Not empty
+Not Found
+Not shared
+Not shared by {notSharedByFullName}
+Not synced
+Number
+Number of decimals
+Number type
+Object destination
+Object-Level
+Objects and fields permissions settings
+Off the beaten path
+On which object(s) should this trigger be available
+Only date & participants will be shared with your team.
+Only the timestamp & participants will be shared with your team.
+Open command menu
+Open Gmail
+Open in
+Open Outlook
+Open the ⌘K to trigger this workflow
+Opened
+Optional secret used to compute the HMAC signature for webhook payloads
+or
+Or
+Organization
+Other
+Other workspaces
+Others
+Our team can help you set up your workspace to match your specific needs and workflows.
+Output Field {fieldNumber}
+Override Draft
+Page Not Found
+Password has been updated
+Password reset link has been sent to the email
+Paste the code below
+People I’ve sent emails to and received emails from.
+People I’ve sent emails to.
+Percent
+Percent empty
+Percent not empty
+Percentage
+Permanently destroy record
+Permanently destroy records
+Permanently destroy workflow
+Permanently destroy workflows
+Permissions · {objectLabelSingular}
+Phone number copied to clipboard
+Pick a {objectLabel} record
+Picture
+Please check your email for a verification link.
+Please create agents in the AI settings to use in workflows.
+Please refresh the page.
+Please search for a user first
+Please start your subscription first
+Please type \"{confirmationValue}\" to confirm you want to delete this API Key. Be aware that any script using this key will stop working.
+Please type \"yes\" to confirm you want to delete this webhook.
+Plural
+Polish
+Portuguese — Brazil
+Portuguese — Portugal
+Postcode
+Prefilling your workspace data...
+Prevent from assigning the same value to different records
+Preview
+Previous AI Chats
+Price updated.
+Primary Email
+Privacy Policy
+Pro
+Processing...
+Profile - Settings
+Provide your OIDC provider details
+Provision a complete and secure hosting environment on these domains.
+Pseudo-English
+Public domain
+Public Domain
+Public domain created successfully
+Public domain successfully deleted
+Public Domains
+Queue information is not available because the worker is down
+Queue performance
+Receive an email containing password update link
+Recent Events (oldest → newest)
+Reconnect
+Record creation stopped. {formattedCreatedRecordsCount} records created.
+Record image
+Record label
+Record Page
+Record Selection
+Redirect Url copied to clipboard
+Redirection URI
+Regenerate an API key
+Regenerate key
+Regenerate Key
+Relation type
+Relative
+Releases
+Reload
+Remote
+Remove account
+Remove as default
+Remove Deleted filter
+Remove filter
+Remove from favorites
+Remove handoff
+Remove Handoff
+Remove option
+Remove Sorting
+Remove sorting?
+Renewal date
+Reorder field
+Resend email
+Reset 2FA
+Reset Password
+Reset to
+Reset to default
+Reset to Default
+Reset variable
+REST
+Restart
+Restart Import
+Restore
+Restore record
+Restore records
+Results
+Revoked for this object
+Role name
+Role name cannot be empty
+Role updated successfully
+Romanian
+Run a workflow and return here to view its executions
+Run Function
+Russian
+Saturday
+Save as new view
+Search ''{commandMenuSearch}'' with...
+Search a field...
+Search a role...
+Search a team member...
+Search a type
+Search agents
+Search an agent...
+Search an assigned {roleTargetDisplayName}...
+Search an index...
+Search an object
+Search any field
+Search API keys
+Search config variables
+Search country
+Search currency
+Search fields
+Search for an object...
+Search handoffs...
+Search icon
+Search records
+seat / month
+seat / month - billed yearly
+Seats
+Second
+Secret
+Secret (optional)
+see
+See
+See {objectLabelPlural}
+See active version
+See deleted records
+See deleted runs
+See deleted workflows
+See Fields
+See Records on All Objects
+See runs
+See version
+See versions
+See versions history
+See workflow
+See workflows
+Select a field from a previous step
+Select a role
+Select a target agent
+Select Action
+Select Agent
+Select an option
+Select column...
+Select file
+Select Graph Type
+Select Group
+Select header row
+Select Source
+Select the default value for this boolean field
+Select the events you wish to send to this endpoint
+Select the sheet to use
+Select your preferred language
+Send
+Send an invite email to your team
+Send Email
+Sending...
+Sent
+Sent and Received
+Serbian (Cyrillic)
+Service Provider Details
+Set a default role for this workspace
+Set as default
+Set email visibility, manage your blocklist and more.
+Set global workspace preferences
+Set the name of your custom domain and configure your DNS records.
+Set the name of your public domain and configure your DNS records.
+Set the name of your subdomain
+Setting up your database...
+Settings All Access
+Settings permissions
+setup key
+Setup key copied to clipboard
+Setup your 2FA
+Seventh
+Share this link to invite users to join your workspace
+Short
+Should changing a field's label also change the API name?
+Should changing an object's label also change the API?
+Show hidden groups
+Show only rows with errors
+Side Panel
+Sign In
+Sign in or Create an account
+Sign Up
+Single sign-on (SSO)
+Singular
+Sixth
+Skip
+SMTP Configuration
+SMTP Encryption
+SMTP Password
+SMTP Port
+SMTP Server
+SMTP Username
+smtp.example.com
+Some
+Sorry, something went wrong
+Source
+Spanish
+SSO (SAML / OIDC)
+Stages
+Start a conversation with your AI agent to get workflow insights, task assistance, and process guidance
+Start Your Subscription
+State
+Status
+Stored in database
+Subdomain
+Subdomain already taken
+Subdomain updated
+Sub-Fields
+Subject and metadata
+Subject and metadata will be shared with your team.
+Subject not shared
+Subject, body and attachments will be shared with your team.
+Subscribe
+Subscribe Now
+Subscription activated.
+Subscription has been switched to Organization Plan.
+Subscription has been switched to Yearly.
+Successfully merged {recordCount} records
+Suggested
+Sunday
+Swedish
+Switch to Organization
+Switch to Yearly
+Sync failed
+Synchronize Field Label and API Name
+Synchronize Objects Labels and API Names
+System
+System Prompt*
+System settings
+System settings - Monday
+System settings - Saturday
+System settings - Sunday
+Target Agent
+Terms of Service
+Test
+Test Workflow
+Test your function
+Text
+Text copied to clipboard
+The default country code for new phone numbers.
+The default country for new addresses
+The description of this field
+The email associated to your account
+The icon your workflow trigger will display in the command menu
+The name and icon of this field
+The name of your connection
+The name of your Domain
+The name of your organization
+The page you're seeking is either gone or never was. Let's get you back on track
+The selected record(s) will be passed to your workflow
+The values of this field
+The values of this field must be unique
+The whole event details will be shared with your team.
+Theme
+Theme 
+then
+There are no associated files with this record.
+There are required columns that are not matched or ignored. Do you want to continue?
+There are still some rows that contain errors. Rows with errors will be ignored when submitting.
+There was an error while updating password.
+Thinking...
+Third
+This action cannot be undone. This will permanently delete this user and remove them from all their assignments.
+This action cannot be undone. This will permanently delete your agent.<0/>Please type in the agent name to confirm.
+This action cannot be undone. This will permanently delete your entire workspace. <0/> Please type in your email to confirm.
+This action cannot be undone. This will permanently remove the handoff configuration.
+This database value overrides environment settings. 
+This is required to enable manual row reordering.
+This role is assigned to these {roleTargetDisplayName}.
+This setting can only be configured through environment variables.
+This should never happen
+This value will be saved to the database.
+This week
+This will revert the database value to environment/default value. The database override will be removed and the system will use the environment settings.
+Tidy up workflow
+Time format
+Time zone
+Timeline
+Timestamp and participants will be shared with your team.
+Toggle all object permissions
+Toggle all settings permissions
+Tomorrow
+Track your {intervalLabel} workflow credit consumption.
+Trial expired. Please contact your admin
+Trial expired. Please update your billing details.
+Trigger at hour
+Trigger at minute
+Trigger interval
+Trigger Type
+True
+Try our REST or GraphQL API playgrounds.
+Try with another email
+Turkish
+Two Factor Authentication
+Two factor authentication provisioning failed.
+Two-Factor Authentication
+Two-factor authentication setup completed successfully!
+Type anything
+Ukrainian
+Unable to Reach Back-end
+Unique
+Unknown
+Unknown error
+Unlimited contacts
+Untitled
+Untitled role
+Untitled Workflow
+update
+Update agent information
+Update your account's configuration. Configure any combination of IMAP, SMTP, and CalDAV as needed.
+Upload .xlsx, .xls or .csv file
+Upload file
+Upload File
+Upload the XML file with your connection infos
+Use as draft
+Use authenticator apps and browser extensions like 1Password, Authy, Microsoft Authenticator to generate one-time passwords
+Use our API or add your first {objectLabel} manually
+User Impersonation
+User Info
+User is not logged in
+User Roles
+Using default application value. Configure via environment variables.
+Using default value. Set a custom value to override.
+Validate Data
+Value is set in the server environment, it may be a different value on the worker.
+Variable deleted successfully.
+Variable not found
+Variable updated successfully.
+Verify
+Verify code from the app
+Verify the code from the app
+Version of the application
+Vietnamese
+View billing details
+View Previous AI Chats
+View type
+Visibility
+Visible fields
+Visible groups
+Visualize
+was created by
+was deleted by
+was restored by
+We encountered an issue verifying
+We support your square PNGs, JPEGs and GIFs under 10MB
+We will activate your paid plan. Do you want to proceed?
+We will send a POST request to this endpoint for each new event in application/json format
+We will send a POST request to this endpoint for each new event in application/json format.
+We will send your a link to verify domain ownership
+Webhook {targetUrl} created successfully
+Webhook {targetUrl} updated successfully
+Webhook deleted successfully
+Webhook ID is required for deletion
+Webhook ID is required for updates
+Week
+Welcome to {workspaceName}
+What this API can do: Select a user role to define its permissions.
+When the API key will expire.
+When the key will be disabled
+Workspace Deletion
+Workspace Domain
+Workspace Info
+Workspace logo
+Workspace name
+Wrap on record pages
+Write a description
+Write a description for this agent
+year
+yearly
+years
+yes
+Yesterday
+You already belong to the workspace {workspaceDisplayName}
+You already belong to this workspace
+You are not allowed to create records for this object
+You can set up any combination of IMAP (receiving emails), SMTP (sending emails), and CalDAV (calendar sync).
+You will be charged ${enterprisePrice} per user per month billed annually.
+You will be charged ${enterprisePrice} per user per month.
+You will be charged ${yearlyPrice} per user per month billed annually. A prorata with your current subscription will be applied.
+You will lose all your mappings.
+Your app version is out of date. Please refresh the page.
+Your email subjects and meeting titles will be shared with your team.
+Your emails and events content will be shared with your team.
+Your name as it will be displayed
+Your name as it will be displayed on the app
+Your Workspace
+Your workspace doesn't have an active subscription.
+Your workspace doesn't have an active subscription. Please contact your admin.
+Your workspace will be disabled
+You're about to change your workspace subdomain. This action will log out all users.

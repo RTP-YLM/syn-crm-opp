@@ -35,10 +35,10 @@ export { BACKGROUND } from './animated-placeholder/constants/Background';
 export { DARK_BACKGROUND } from './animated-placeholder/constants/DarkBackground';
 export { DARK_MOVING_IMAGE } from './animated-placeholder/constants/DarkMovingImage';
 export { MOVING_IMAGE } from './animated-placeholder/constants/MovingImage';
-export { Card } from './card/components/Card';
 export { CardContent } from './card/components/CardContent';
 export { CardFooter } from './card/components/CardFooter';
 export { CardHeader } from './card/components/CardHeader';
+export { Card } from './card/components/Card';
 export {
   SectionAlignment,
   SectionFontColor,

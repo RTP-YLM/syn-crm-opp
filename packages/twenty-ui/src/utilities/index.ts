@@ -9,8 +9,8 @@
 
 export { AnimatedCircleLoading } from './animation/components/AnimatedCircleLoading';
 export { AnimatedContainer } from './animation/components/AnimatedContainer';
-export { AnimatedEaseIn } from './animation/components/AnimatedEaseIn';
 export { AnimatedEaseInOut } from './animation/components/AnimatedEaseInOut';
+export { AnimatedEaseIn } from './animation/components/AnimatedEaseIn';
 export { AnimatedFadeOut } from './animation/components/AnimatedFadeOut';
 export { AnimatedRotate } from './animation/components/AnimatedRotate';
 export { AnimatedTextWord } from './animation/components/AnimatedTextWord';

@@ -11,8 +11,8 @@ export { JsonArrayNode } from './components/JsonArrayNode';
 export { JsonNestedNode } from './components/JsonNestedNode';
 export { JsonNode } from './components/JsonNode';
 export { JsonObjectNode } from './components/JsonObjectNode';
-export { JsonTree } from './components/JsonTree';
 export { JsonTreeContextProvider } from './components/JsonTreeContextProvider';
+export { JsonTree } from './components/JsonTree';
 export { JsonValueNode } from './components/JsonValueNode';
 export type {
   ShouldExpandNodeInitiallyProps,

@@ -1,0 +1,100 @@
+Name \"{computedMetadataNameFromLabel}\" cannot be the same on both side of the relation
+Name \"{flatFieldMetadataName}\" is not available
+Name \"{flatFieldMetadataName}\" is not available as it is already used by another field
+Object related to updated field does not have a label identifier
+Object targeted by field to create not found
+Object targeted by the relation not found
+Object to delete not found
+Object to update not found
+Object with same id already exists
+ObjectMetadataId is required to create a view.
+Open Record In
+Operand
+Opportunities linked to the company.
+Opportunity amount
+Opportunity close date
+Opportunity company
+Opportunity probability
+Opportunity record position
+Opportunity stage
+Option id is invalid
+Option id is required
+Option label \"{sanitizedLabel}\" is beneath 1 character
+Option label exceeds 63 characters
+Option label format not supported
+Option label must be a string of at least one character
+Option value \"{sanitizedValue}\" is beneath 1 character
+Option value exceeds 63 characters
+Option value format not supported
+Option value is required
+Option value must be a string of at least one character
+Optional aggregate operation
+Options are required for enum fields
+Page Layout ID
+Parent View Filter Group
+Parent View Filter Group Id
+Password too weak
+People linked to the company.
+Person record Position
+Phones
+Position in the parent view filter group
+Position in the view filter group
+Position in view filter group
+Preferred color scheme
+Preferred language
+Probability
+Provided and inferred calling code are conflicting
+Provided and inferred country code are conflicting
+Provided country code and calling code are conflicting
+Provided phone number is invalid {number}
+provider
+Public domain already registered
+Recurring Event ID
+Related user email address
+Relation creation payload is required
+Relation field target metadata not found
+Remote objects are not production ready yet
+Remote objects are not supported yet
+Request has expired, please try again.
+Search vector
+Standard objects cannot be deleted
+Start of the week
+State of the workflow run
+Statuses
+Statuses cannot be set manually.
+Step is not a form
+String \"{name}\" is not valid: must start with lowercase letter and contain only alphanumeric letters
+Sub field name
+Sync Cursor
+Sync Cursor. Used for syncing events from the calendar provider
+Sync stage
+Sync stage started at
+Sync status
+Target object metadata not found for {connectFieldName}
+Task attachments
+Task record position
+Task targets
+Tasks assigned to the workspace member
+Tasks tied to the company
+Tasks tied to the contact
+Tasks tied to the opportunity
+The account handle (email, username, phone number, etc.)
+The account provider
+The company Linkedin account
+The company name
+The company Twitter/X account
+The company website URL. We use this url to fetch the company icon
+The creator of the record
+The current statuses of the workflow versions
+The date the message was received
+The executor of the workflow
+The folder this favorite belongs to
+The initial version of a workflow can not be deleted
+The name is not available
+The opportunity name
+The singular and plural labels cannot be the same for an object
+The singular and plural names cannot be the same for an object
+The workflow automated trigger settings
+The workflow automated trigger type
+The workflow last published version id
+The workflow name
