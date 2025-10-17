@@ -709,53 +709,53 @@ msgstr "นโยบายการสร้างผู้ติดต่ออ
 
 #. js-lingui-id: RnsmQs
 #: src/modules/person/standard-objects/person.workspace-entity.ts
-msgid "Contact's avatar"
-msgstr "รูปโปรไฟล์ผู้ติดต่อ"
+msgid "Contact’s avatar"
+msgstr ""
 
 #. js-lingui-id: pL+pqi
 #: src/modules/person/standard-objects/person.workspace-entity.ts
-msgid "Contact's city"
-msgstr "เมืองของผู้ติดต่อ"
+msgid "Contact’s city"
+msgstr ""
 
 #. js-lingui-id: VnWMlz
 #: src/modules/person/standard-objects/person.workspace-entity.ts
-msgid "Contact's company"
-msgstr "บริษัทของผู้ติดต่อ"
+msgid "Contact’s company"
+msgstr ""
 
 #. js-lingui-id: ITlFIB
 #: src/modules/person/standard-objects/person.workspace-entity.ts
-msgid "Contact's Emails"
-msgstr "Email ของผู้ติดต่อ"
+msgid "Contact’s Emails"
+msgstr ""
 
 #. js-lingui-id: GuRtLY
 #: src/modules/person/standard-objects/person.workspace-entity.ts
-msgid "Contact's job title"
-msgstr "ตำแหน่งงานของผู้ติดต่อ"
+msgid "Contact’s job title"
+msgstr ""
 
 #. js-lingui-id: QrCvRQ
 #: src/modules/person/standard-objects/person.workspace-entity.ts
-msgid "Contact's Linkedin account"
-msgstr "บัญชี Linkedin ของผู้ติดต่อ"
+msgid "Contact’s Linkedin account"
+msgstr ""
 
 #. js-lingui-id: 6xPSVt
 #: src/modules/person/standard-objects/person.workspace-entity.ts
-msgid "Contact's name"
-msgstr "ชื่อผู้ติดต่อ"
+msgid "Contact’s name"
+msgstr ""
 
 #. js-lingui-id: Y37CZ4
 #: src/modules/person/standard-objects/person.workspace-entity.ts
-msgid "Contact's phone number"
-msgstr "หมายเลขโทรศัพท์ผู้ติดต่อ"
+msgid "Contact’s phone number"
+msgstr ""
 
 #. js-lingui-id: zsW3gg
 #: src/modules/person/standard-objects/person.workspace-entity.ts
-msgid "Contact's phone numbers"
-msgstr "หมายเลขโทรศัพท์ผู้ติดต่อ"
+msgid "Contact’s phone numbers"
+msgstr ""
 
 #. js-lingui-id: uuZ00G
 #: src/modules/person/standard-objects/person.workspace-entity.ts
-msgid "Contact's X/Twitter account"
-msgstr "บัญชี X/Twitter ของผู้ติดต่อ"
+msgid "Contact’s X/Twitter account"
+msgstr ""
 
 #. js-lingui-id: LZf/L8
 #: src/engine/core-modules/common/utils/find-flat-entity-by-id-in-flat-entity-maps-or-throw.util.ts

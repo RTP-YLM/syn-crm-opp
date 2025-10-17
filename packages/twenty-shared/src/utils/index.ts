@@ -39,8 +39,8 @@ export { trimAndRemoveDuplicatedWhitespacesFromString } from './trim-and-remove-
 export { throwIfNotDefined } from './typeguard/throwIfNotDefined';
 export { absoluteUrlSchema } from './url/absoluteUrlSchema';
 export { buildSignedPath } from './url/buildSignedPath';
-export { getAbsoluteUrlOrThrow } from './url/getAbsoluteUrlOrThrow';
 export { getAbsoluteUrl } from './url/getAbsoluteUrl';
+export { getAbsoluteUrlOrThrow } from './url/getAbsoluteUrlOrThrow';
 export { getUrlHostnameOrThrow } from './url/getUrlHostnameOrThrow';
 export { isValidHostname } from './url/isValidHostname';
 export { isValidUrl } from './url/isValidUrl';
